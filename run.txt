@@ -1,0 +1,3 @@
+ C:\xampp\php\php.exe -S localhost:8000 -t "C:\Users\Lenovo\OneDrive\Documents\Project\Blood_bank"  
+
+ http://localhost:8000
